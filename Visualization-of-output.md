@@ -1,3 +1,5 @@
+### TimeSpanETA
+
 ```
 TimeSpanETA(long? eTATimeInMs)
 ```
@@ -9,6 +11,8 @@ Returns null if eTATimeInMs is null. Returns TimeSpan.Zero if etaTimeInMs is neg
 
 * long?: Estimated time to finish in milliseconds.
 
+### NumberFormatETA
+
 ```
 NumberFormatETA(long? eTATimeInMs)
 ```
@@ -19,6 +23,8 @@ NumberFormatETAUnsafe(long? eTATimeInMs)
 Returns "Uncalculatable" if eTATimeInMs is null, returns "Negative" if eTATimeInMs is negative, returns "Too long" if eTATimeInMs is for more than a day, returns left time in {hh:mm:ss}. Unsafe method returns left time on same format. (string)
 
 * long?: Estimated time to finish in milliseconds.
+
+### NameETA
 
 ```
 NameETA(long? eTATimeInMs)
@@ -32,6 +38,8 @@ Returns "Uncalculatable" if eTATimeInMs is null, returns "Negative" if eTATimeIn
 Returns {} second(s), {} minute(s) and {} second(s), {} hour(s) and {} minute(s), or {} day(s) and {} hour(s). Unsafe method returns left time directly on same format. 
 
 * long?: Estimated time to finish in milliseconds.
+
+### NameBetterVisualETA
 
 ```
 NameETABetterVisual(long? eTATimeInMs)
