@@ -8,7 +8,7 @@ ResetCounterUint()
 
 Returns true (value was not zero and resetted) or false (value was zero already) value. (bool)
 
-# Methods
+# CalcETA
 
 <sup>4</sup>
 ```
