@@ -1,4 +1,4 @@
-# CalcETA
+### CalcETA by elapsed time in milliseconds.
 
 <sup>1</sup>
 ```
@@ -21,6 +21,8 @@ Returns null if any of parameter is null or returns estimated left time in milli
 * int?/uint? totalIndex: Total index of loop.
 
 * long? totalElapsedTimeInMs: Passed time of loop in milliseconds.
+
+### CalcETA by elapsed time in ticks.
 
 <sup>2</sup>
 ```
@@ -57,6 +59,8 @@ Returns null if any of parameter is null or returns estimated left time in milli
 * long? totalElapsedTicks: Passed ticks of loop.
 
 * long? frequency: Tick of frequency. Frequency must not be zero.
+
+### CalcETA by elapsed time in TimeSpan.
 
 <sup>3</sup>
 ```
