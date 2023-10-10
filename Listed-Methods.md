@@ -1,6 +1,4 @@
-## Listed Methods
-
-### Counter Process
+# Counter Process
 ```
 ResetCounter()
 ```
@@ -10,7 +8,7 @@ ResetCounterUint()
 
 Returns true (value was not zero and resetted) or false (value was zero already) value. (bool)
 
-### Single-thread methods
+# Single-thread methods
 
 <sup>1</sup>
 ```
@@ -92,7 +90,7 @@ Returns null if any of parameter is null or returns estimated left time in milli
 
 * TimeSpan? timeSpan: Passed time of loop in TimeSpan format.
 
-### Multi-thread methods
+# Multi-thread methods
 
 <sup>4</sup>
 ```
@@ -168,7 +166,7 @@ Returns null if any of parameter is null or returns estimated left time in milli
 
 * TimeSpan? timeSpan: Passed time of loop in TimeSpan format.
 
-### Visualization of output 
+# Visualization of output 
 
 ```
 TimeSpanETA(long? eTATimeInMs)
