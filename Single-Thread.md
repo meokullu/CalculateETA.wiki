@@ -80,13 +80,6 @@ Returns null if any of parameter is null or returns estimated left time in milli
 
 * TimeSpan? timeSpan: Passed time of loop in TimeSpan format.
 
-### Examples
-
-* TimeSpanETA(90000) => (TimeSpan)00:01:30
-* NumberFormatETA(90000) => "0:1:30"
-* NameETA(90000) => "1 minute(s) and 30 second(s)" (recommended for high-CPU-intense algorithm)
-* NameETABetterVisual(90000) => "1 minute and 30 seconds"(recommended for low-CPU-intense algorithm in order to offer better visual output)
-
 ### Output
 
 * CalcETA<sup>1</sup>(5, 10, 1000) => (long)1000
