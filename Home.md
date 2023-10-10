@@ -1,5 +1,7 @@
 Welcome to the CalculateETA wiki!
 
+![Test](https://github.com/meokullu/CalculateETA/blob/master/CalculateETA/Resources/icon.png)
+
 #### Single Thread
 * For Single Thread; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/Single-Thread)
 
