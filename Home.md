@@ -9,7 +9,7 @@ Welcome to the CalculateETA wiki!
 * Multi Thread; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/Multi-Thread)
 
 #### Visualization of output
-* Visualizatin of output methods; example of out [See](https://github.com/meokullu/CalculateETA/wiki/Visualization-of-output)
+* Visualization of output methods; example of out [See](https://github.com/meokullu/CalculateETA/wiki/Visualization-of-output)
 
 
 
