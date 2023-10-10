@@ -45,3 +45,10 @@ Returns "Uncalculatable" if eTATimeInMs is null, returns "Negative" if eTATimeIn
 Returns {} second/seconds, {} minute/minutes and {} second/seconds, {} hour/hours and {} minute/minutes, or {} day/days and {} hour/hours. Unsafe method returns left time directly on same format.
 
 * long?: Estimated time to finish in milliseconds.
+
+### Output
+
+* TimeSpanETA(90000) => (TimeSpan)00:01:30
+* NumberFormatETA(90000) => "0:1:30"
+* NameETA(90000) => "1 minute(s) and 30 second(s)" (recommended for high-CPU-intense algorithm)
+* NameETABetterVisual(90000) => "1 minute and 30 seconds"(recommended for low-CPU-intense algorithm in order to offer better visual output)
