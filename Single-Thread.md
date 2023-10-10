@@ -1,4 +1,4 @@
-# Single-thread methods
+# CalcETA
 
 <sup>1</sup>
 ```
