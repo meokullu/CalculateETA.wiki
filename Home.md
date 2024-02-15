@@ -9,7 +9,7 @@ Welcome to the CalculateETA wiki!
 * For Multi Thread; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/Multi-Thread)
 
 #### High Dense
-* For High dense; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/High-Dense)
+* For High dense; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/HighDense)
 
 #### Asynchronous methods
 * For Asynchronous; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/Asynchronous-methods)
