@@ -17,6 +17,8 @@ Welcome to the CalculateETA wiki!
 #### Visualization of output
 * Visualization of output methods; example of out [See](https://github.com/meokullu/CalculateETA/wiki/Visualization-of-output)
 
+#### Report
+* For Report; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/Report)
 
 
 
