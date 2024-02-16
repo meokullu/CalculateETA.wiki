@@ -40,22 +40,10 @@ CalcETA(int? totalIndex, long? totalElapsedTicks, long? frequency)
 CalcETAUnSafe(int? totalIndex, long? totalElapsedTicks, long? frequency)
 ```
 ```
-CalcETAHighDense(int? totalIndex, long? totalElapsedTicks, long? frequency)
-```
-```
-CalcETAHighDenseUnsafe(int? totalIndex, long? totalElapsedTicks, long? frequency)
-```
-```
 CalcETA(uint? totalIndex, long? totalElapsedTicks, long? frequency)
 ```
 ```
 CalcETAUnsafe(uint? totalIndex, long? totalElapsedTicks, long? frequency)
-```
-```
-CalcETAHighDense(uint? totalIndex, long? totalElapsedTicks, long? frequency)
-```
-```
-CalcETAHighDenseUnsafe(uint? totalIndex, long? totalElapsedTicks, long? frequency)
 ```
 
 Returns null if any of parameter is null or returns estimated left time in milliseconds (long?)
