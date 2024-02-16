@@ -36,8 +36,8 @@ CalcETAHighDenseUnsafe(int? totalIndex, long? totalElapsedTicks, long? frequency
 CalcETAHighDense(uint? totalIndex, long? totalElapsedTicks, long? frequency)
 ```
 ```
-CalcETAHighDenseUnsafe(uint? totalIndex, long? totalElapsedTicks, long? frequency)```
-
+CalcETAHighDenseUnsafe(uint? totalIndex, long? totalElapsedTicks, long? frequency)
+```
 Returns null if any of parameter is null or returns estimated left time in milliseconds (long?)
 
 * int?/uint? index: Current index of loop. Index must not be zero.
