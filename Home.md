@@ -1,5 +1,7 @@
 Welcome to the CalculateETA wiki!
 
+CalculateETA is a project to calculate estimated time to arrive on loops whether it is in single-thread or multi-thread applicatons.
+
 ![CalculateETA](https://github.com/meokullu/CalculateETA/blob/master/CalculateETA/Resources/icon.png)
 
 #### Single Thread
@@ -16,6 +18,9 @@ Welcome to the CalculateETA wiki!
 
 #### Visualization of output
 * Visualization of output methods; example of out [See](https://github.com/meokullu/CalculateETA/wiki/Visualization-of-output)
+
+#### Text messages
+* Visualization of output methods; example of out [See](https://github.com/meokullu/CalculateETA/wiki/Text-messages)
 
 #### Report
 * For Report; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/Report)
