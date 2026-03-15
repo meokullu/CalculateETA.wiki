@@ -20,10 +20,10 @@ CalculateETA is a project to calculate estimated time to arrive on loops whether
 * Visualization of output methods; example of out [See](https://github.com/meokullu/CalculateETA/wiki/6.-Visualization-of-output)
 
 #### Text messages
-* Preset text messages methods; example of out [See](https://github.com/meokullu/CalculateETA/wiki/7.-Text-messages)
+* Preset text messages methods; example of out [See](https://github.com/meokullu/CalculateETA/wiki/8.-Text_Messages)
 
 #### Report
-* For Report; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/8.-Report)
+* For Report; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/7.-Report)
 
 #### Correction
 * For Correction; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/9.-Correction)
