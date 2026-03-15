@@ -25,6 +25,9 @@ CalculateETA is a project to calculate estimated time to arrive on loops whether
 #### Report
 * For Report; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/7.-Report)
 
+#### Counter
+* For Counter; methods [See](https://github.com/meokullu/CalculateETA/wiki/9.-Counter)
+
 #### Correction
 * For Correction; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/10.-Correction)
 
