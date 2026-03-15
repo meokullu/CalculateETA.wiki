@@ -8,25 +8,25 @@ CalculateETA is a project to calculate estimated time to arrive on loops whether
 * For Single Thread; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/2.-Single-Thread)
 
 #### Multi Thread
-* For Multi Thread; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/Multi-Thread)
+* For Multi Thread; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/3.-Multi-Thread)
 
 #### High Dense
-* For High dense; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/HighDense)
+* For High dense; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/4.-HighDense)
 
 #### Asynchronous methods
-* For Asynchronous; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/Asynchronous-methods)
+* For Asynchronous; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/5.-Asynchronous-methods)
 
 #### Visualization of output
-* Visualization of output methods; example of out [See](https://github.com/meokullu/CalculateETA/wiki/Visualization-of-output)
+* Visualization of output methods; example of out [See](https://github.com/meokullu/CalculateETA/wiki/6.-Visualization-of-output)
 
 #### Text messages
-* Preset text messages methods; example of out [See](https://github.com/meokullu/CalculateETA/wiki/Text-messages)
+* Preset text messages methods; example of out [See](https://github.com/meokullu/CalculateETA/wiki/7.-Text-messages)
 
 #### Report
-* For Report; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/Report)
+* For Report; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/8.-Report)
 
 #### Correction
-* For Correction; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/Correction)
+* For Correction; methods, example of output [See](https://github.com/meokullu/CalculateETA/wiki/9.-Correction)
 
 
 
